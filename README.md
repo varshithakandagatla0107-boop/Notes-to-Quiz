@@ -27,7 +27,7 @@ Students spend a lot of time turning class notes into practice questions, so man
 5. The app renders the quiz, checks answers, and shows the score, accuracy and review.
 
 ## Live Demo
-PASTE-YOUR-LIVE-LINK-HERE
+https://notes-to-quiz-406091497990.asia-southeast1.run.app
 
 ## Team
 TEAM-SVAN: Kandagatla Varshitha, Brahmmarouthu Shashank, Dodla Ashwini, Dasari Sri Nitya
