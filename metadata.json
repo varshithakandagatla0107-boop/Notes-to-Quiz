@@ -1,0 +1,6 @@
+{
+  "name": "Notes to Quiz",
+  "description": "Turn class notes into interactive multiple-choice quizzes with instant explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
