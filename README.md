@@ -30,7 +30,7 @@ Students spend a lot of time turning class notes into practice questions, so man
 PASTE-YOUR-LIVE-LINK-HERE
 
 ## Team
-TEAM-NAME: Member 1, Member 2, Member 3, Member 4
+TEAM-SVAN: Kandagatla Varshitha, Brahmmarouthu Shashank, Dodla Ashwini, Dasari Sri Nitya
 
 ## Note
 AI can make mistakes, so check answers against your own notes.
